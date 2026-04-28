@@ -1,0 +1,1376 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elan vs Scam Altman</title>
+    <link rel="icon" type="image/x-icon" href="logo.jpg" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #020b12;
+        color: #fff;
+        overflow-x: hidden;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      #particles {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+      }
+
+      .navbar {
+        height: 90px;
+        background: #06121c;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5%;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-weight: 900;
+        font-size: 28px;
+      }
+
+      .logo img {
+        width: 62px;
+        height: 62px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .logo span {
+        color: #ffd21f;
+      }
+
+      .navlinks {
+        display: flex;
+        gap: 35px;
+        font-weight: 800;
+        font-size: 14px;
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .icon {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        background: #111b25;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        font-weight: 900;
+        transition: 0.3s ease;
+      }
+
+      .icon:hover {
+        transform: translateY(-4px) scale(1.08);
+        box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+      }
+
+      .buy-btn {
+        background: #ffd21f;
+        color: #000;
+        padding: 15px 28px;
+        border-radius: 12px;
+        font-weight: 900;
+        box-shadow: 0 0 25px rgba(255, 210, 31, 0.35);
+        animation: glowPulse 2s infinite;
+        transition: transform 0.25s ease;
+      }
+
+      .buy-btn:hover {
+        transform: scale(1.08);
+      }
+
+      .hero {
+        min-height: 760px;
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(
+          90deg,
+          #c9f6ff 0%,
+          #bdefff 46%,
+          #080b10 47%,
+          #180707 100%
+        );
+        z-index: 1;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+            circle at 20% 70%,
+            rgba(255, 255, 255, 0.55),
+            transparent 24%
+          ),
+          radial-gradient(
+            circle at 85% 40%,
+            rgba(255, 0, 0, 0.18),
+            transparent 35%
+          );
+        animation: bgMove 8s ease-in-out infinite alternate;
+      }
+
+      .split-line {
+        position: absolute;
+        left: 50%;
+        top: -40px;
+        width: 80px;
+        height: 115%;
+        transform: translateX(-50%);
+        background: #fff;
+        clip-path: polygon(
+          40% 0,
+          80% 0,
+          55% 27%,
+          85% 27%,
+          35% 65%,
+          62% 65%,
+          25% 100%,
+          0 100%,
+          35% 62%,
+          8% 62%,
+          58% 25%,
+          30% 25%
+        );
+        filter: drop-shadow(0 0 16px #ffd21f) drop-shadow(0 0 30px #ffd21f);
+        z-index: 5;
+        animation: flicker 1.4s infinite;
+      }
+
+      .vs {
+        position: absolute;
+        left: 50%;
+        top: 43%;
+        transform: translate(-50%, -50%);
+        z-index: 6;
+        font-size: 80px;
+        color: #fff;
+        font-weight: 900;
+        text-shadow: 0 0 25px #ffd21f;
+        animation: vsPulse 1.8s infinite;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 8;
+        min-height: 760px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        padding: 70px 6%;
+      }
+
+      .left-copy {
+        animation: slideLeft 1s ease forwards;
+      }
+
+      .right-copy {
+        animation: slideRight 1s ease forwards;
+        padding-left: 90px;
+      }
+
+      .right-copy h1 {
+        font-size: 72px;
+        line-height: 0.9;
+        max-width: 520px;
+        font-weight: 1000;
+        font-style: italic;
+      }
+
+      .right-copy p {
+        font-size: 22px;
+        font-weight: 800;
+        line-height: 1.6;
+        max-width: 360px;
+      }
+
+      .left-copy h1 {
+        font-size: 82px;
+        line-height: 0.9;
+        font-weight: 1000;
+        font-style: italic;
+      }
+
+      .left-copy h1 {
+        color: #06121c;
+      }
+
+      .right-copy h1 {
+        color: #fff;
+      }
+
+      .right-copy h1 span {
+        color: #ff342d;
+      }
+
+      @media (max-width: 900px) {
+        .left-copy p,
+        .right-copy p {
+          display: none;
+        }
+      }
+
+      .badge {
+        display: inline-block;
+        margin: 25px 0 18px;
+        padding: 10px 22px;
+        border-radius: 999px;
+        font-weight: 900;
+        background: #08243b;
+        color: white;
+      }
+
+      .right-copy .badge {
+        background: #821d1d;
+      }
+
+      .left-copy p {
+        color: #07121b;
+        font-size: 22px;
+        font-weight: 800;
+        line-height: 1.5;
+      }
+
+      .right-copy p {
+        font-size: 22px;
+        font-weight: 800;
+        line-height: 1.6;
+      }
+
+      @media (max-width: 900px) {
+        .right-copy {
+          padding-left: 0;
+        }
+
+        .right-copy h1 {
+          font-size: 52px;
+          max-width: none;
+        }
+
+        .right-copy p {
+          max-width: none;
+        }
+      }
+
+      .character {
+        position: absolute;
+        bottom: 90px;
+        width: 360px;
+        z-index: 7;
+        animation: float 4s ease-in-out infinite;
+        transition: 0.2s ease;
+      }
+
+      .character.left {
+        left: 28%;
+        transform: translateX(-50%);
+      }
+
+      .character.right {
+        right: 25%;
+        transform: translateX(50%);
+        animation-delay: 0.8s;
+      }
+
+      .skyline {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 180px;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+      }
+
+      .bottom-panel {
+        position: relative;
+        z-index: 20;
+        width: 78%;
+        margin: -120px auto 35px;
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr 1.2fr;
+        gap: 25px;
+        padding: 30px;
+        border-radius: 20px;
+        background: rgba(3, 15, 24, 0.82);
+        backdrop-filter: blur(18px);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+      }
+
+      .panel-text {
+        font-size: 20px;
+        line-height: 1.45;
+      }
+
+      .panel-text strong {
+        color: #32a9ff;
+        font-size: 28px;
+      }
+
+      .panel-text span {
+        color: #ffd21f;
+        font-weight: 900;
+        font-size: 25px;
+      }
+
+      .panel-buttons {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 18px;
+      }
+
+      .panel-buttons a {
+        text-align: center;
+        padding: 18px;
+        border-radius: 12px;
+        font-size: 22px;
+        font-weight: 900;
+      }
+
+      .chart-btn {
+        border: 2px solid #ffd21f;
+        transition: 0.3s ease;
+      }
+
+      .chart-btn:hover {
+        background: #ffd21f;
+        color: #000;
+        transform: translateY(-4px);
+      }
+
+      .contract-box {
+        background: rgba(0, 0, 0, 0.25);
+        border-radius: 15px;
+        padding: 20px;
+        line-height: 1.7;
+      }
+
+      .contract-box small {
+        color: #9aa7b5;
+        font-weight: 900;
+      }
+
+      .copy {
+        color: #fff;
+        word-break: break-all;
+      }
+
+      .features {
+        position: relative;
+        z-index: 2;
+        width: 78%;
+        margin: 0 auto 35px;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        background: rgba(3, 15, 24, 0.9);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 16px;
+        overflow: hidden;
+      }
+
+      .feature {
+        padding: 25px 18px;
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        justify-content: center;
+        border-right: 1px solid rgba(255, 255, 255, 0.08);
+        font-weight: 900;
+        transition: 0.35s ease;
+      }
+
+      .feature:hover {
+        background: rgba(255, 210, 31, 0.08);
+        transform: translateY(-4px);
+      }
+
+      .feature:last-child {
+        border-right: none;
+      }
+
+      .feature b {
+        font-size: 32px;
+      }
+
+      .sections {
+        position: relative;
+        z-index: 2;
+        width: 78%;
+        margin: 0 auto 35px;
+        display: grid;
+        grid-template-columns: 1fr 1.15fr;
+        gap: 28px;
+      }
+
+      .card {
+        background: rgba(3, 15, 24, 0.9);
+        border: 1px solid rgba(255, 255, 255, 0.13);
+        border-radius: 18px;
+        padding: 32px;
+        min-height: 320px;
+        box-shadow: 0 0 40px rgba(0, 0, 0, 0.25);
+        transition: 0.35s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 0 45px rgba(255, 210, 31, 0.12);
+      }
+
+      .card h2 {
+        font-size: 38px;
+        margin-bottom: 25px;
+      }
+
+      /* V2 GOD MODE TOKENOMICS */
+      .token-v2 {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .token-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 16px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.035);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        font-weight: 800;
+        transition: 0.3s ease;
+      }
+
+      .token-row:hover {
+        transform: translateY(-4px);
+        background: rgba(255, 210, 31, 0.08);
+        border-color: rgba(255, 210, 31, 0.6);
+      }
+
+      .token-row span {
+        color: #9fb3c8;
+      }
+
+      .token-row b {
+        color: #fff;
+        text-align: right;
+      }
+
+      .contract-v2 {
+        margin-top: 8px;
+        padding: 16px;
+        border-radius: 14px;
+        background: rgba(0, 0, 0, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .contract-v2 small,
+      .progress-box small {
+        color: #9aa7b5;
+        font-weight: 900;
+        display: block;
+        margin-bottom: 10px;
+      }
+
+      .contract-line {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .contract-line span {
+        font-size: 13px;
+        word-break: break-all;
+        color: #fff;
+      }
+
+      .contract-line button {
+        border: none;
+        background: #ffd21f;
+        color: #000;
+        padding: 9px 15px;
+        border-radius: 9px;
+        font-weight: 900;
+        cursor: pointer;
+        transition: 0.25s ease;
+      }
+
+      .contract-line button:hover {
+        transform: scale(1.06);
+        box-shadow: 0 0 18px rgba(255, 210, 31, 0.6);
+      }
+
+      .progress-box {
+        margin-top: 8px;
+        padding: 16px;
+        border-radius: 14px;
+        background: rgba(255, 210, 31, 0.04);
+        border: 1px solid rgba(255, 210, 31, 0.16);
+      }
+
+      .progress-bar {
+        height: 12px;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 999px;
+        overflow: hidden;
+      }
+
+      #progressFill {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, #ffd21f, #ff6a00, #ff3030);
+        border-radius: 999px;
+        transition: width 1.8s ease-out;
+        box-shadow: 0 0 20px rgba(255, 210, 31, 0.6);
+      }
+
+      .progress-label {
+        margin-top: 9px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        color: #9fb3c8;
+        font-weight: 900;
+      }
+
+      .roadmap {
+        display: grid;
+        gap: 18px;
+      }
+
+      .phase {
+        display: flex;
+        gap: 18px;
+        align-items: flex-start;
+      }
+
+      .pin {
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        border: 5px solid;
+        margin-top: 5px;
+        animation: pinPulse 1.5s infinite;
+      }
+
+      .final-cta {
+        position: relative;
+        z-index: 2;
+        width: 78%;
+        margin: 0 auto 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+        padding: 30px 45px;
+        background: rgba(3, 15, 24, 0.9);
+        border: 1px solid rgba(255, 255, 255, 0.13);
+        border-radius: 18px;
+      }
+
+      .final-cta h2 {
+        font-size: 38px;
+      }
+
+      .final-cta span {
+        color: #38bdf8;
+      }
+
+      .fade-up {
+        opacity: 0;
+        transform: translateY(45px);
+        transition: all 0.8s ease;
+      }
+
+      .fade-up.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @keyframes float {
+        0% {
+          margin-bottom: 0;
+        }
+        50% {
+          margin-bottom: 18px;
+        }
+        100% {
+          margin-bottom: 0;
+        }
+      }
+
+      @keyframes glowPulse {
+        0% {
+          box-shadow: 0 0 10px rgba(255, 210, 31, 0.4);
+        }
+        50% {
+          box-shadow: 0 0 35px rgba(255, 210, 31, 0.9);
+        }
+        100% {
+          box-shadow: 0 0 10px rgba(255, 210, 31, 0.4);
+        }
+      }
+
+      @keyframes flicker {
+        0%,
+        100% {
+          opacity: 1;
+          filter: drop-shadow(0 0 20px #ffd21f) drop-shadow(0 0 40px #ffd21f);
+        }
+        45% {
+          opacity: 0.75;
+          filter: drop-shadow(0 0 8px #ffd21f);
+        }
+        55% {
+          opacity: 1;
+          filter: drop-shadow(0 0 45px #ffd21f);
+        }
+      }
+
+      @keyframes vsPulse {
+        0%,
+        100% {
+          transform: translate(-50%, -50%) scale(1);
+        }
+        50% {
+          transform: translate(-50%, -50%) scale(1.12);
+        }
+      }
+
+      @keyframes slideLeft {
+        from {
+          opacity: 0;
+          transform: translateX(-70px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      @keyframes slideRight {
+        from {
+          opacity: 0;
+          transform: translateX(70px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      @keyframes bgMove {
+        from {
+          transform: scale(1);
+        }
+        to {
+          transform: scale(1.06);
+        }
+      }
+
+      @keyframes pinPulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.25);
+        }
+      }
+
+      @keyframes progressAnim {
+        to {
+          width: 78%;
+        }
+      }
+
+      @media (max-width: 900px) {
+        .navbar {
+          height: auto;
+          flex-direction: column;
+          gap: 20px;
+          padding: 20px;
+        }
+
+        .navlinks {
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 18px;
+        }
+
+        .nav-actions {
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        .hero {
+          min-height: 900px;
+        }
+
+        .hero-content {
+          grid-template-columns: 1fr;
+          text-align: center;
+          gap: 260px;
+          padding-top: 50px;
+        }
+
+        .left-copy h1,
+        .right-copy h1 {
+          font-size: 58px;
+        }
+
+        .character {
+          width: 260px;
+          bottom: 270px;
+        }
+
+        .character.left {
+          left: 32%;
+        }
+
+        .character.right {
+          right: 32%;
+        }
+
+        .bottom-panel,
+        .sections {
+          grid-template-columns: 1fr;
+          width: 92%;
+        }
+
+        .features {
+          width: 92%;
+          grid-template-columns: 1fr;
+        }
+
+        .feature {
+          border-right: none;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .final-cta {
+          width: 92%;
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .final-cta h2 {
+          font-size: 30px;
+        }
+
+        .contract-line {
+          flex-direction: column;
+          align-items: stretch;
+        }
+
+        .contract-line button {
+          width: 100%;
+        }
+      }
+
+      @media (max-width: 900px) {
+        .hero-content {
+          padding: 40px 18px;
+          gap: 300px;
+          align-items: start;
+        }
+
+        .left-copy {
+          text-align: left;
+          padding-left: 10px;
+          max-width: 48%;
+        }
+
+        .right-copy {
+          position: absolute;
+          top: 40px;
+          right: 16px;
+          width: auto;
+          z-index: 10;
+          text-align: right;
+        }
+
+        .left-copy h1,
+        .right-copy h1 {
+          font-size: 42px;
+          line-height: 0.9;
+          max-width: 100%;
+          word-break: normal;
+        }
+
+        .right-copy h1 {
+          font-size: 38px;
+        }
+
+        .badge {
+          font-size: 13px;
+          padding: 9px 14px;
+          white-space: nowrap;
+        }
+
+        .vs {
+          top: 48%;
+          font-size: 62px;
+        }
+
+        .split-line {
+          width: 52px;
+          left: 50%;
+        }
+
+        .character {
+          width: 210px;
+          bottom: 250px;
+        }
+
+        .character.left {
+          left: 28%;
+        }
+
+        .character.right {
+          right: 28%;
+        }
+      }
+
+      .hamburger {
+        display: none;
+        background: #ffd21f;
+        color: #000;
+        border: none;
+        font-size: 26px;
+        font-weight: 900;
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        cursor: pointer;
+      }
+
+      @media (max-width: 900px) {
+        .navbar {
+          flex-direction: row;
+          height: 80px;
+          padding: 0 18px;
+        }
+
+        .logo {
+          font-size: 20px;
+        }
+
+        .logo img {
+          width: 42px;
+          height: 42px;
+        }
+
+        .hamburger {
+          display: block;
+          z-index: 200;
+        }
+
+        .navlinks {
+          position: absolute;
+          top: 80px;
+          left: 0;
+          width: 100%;
+          display: none;
+          flex-direction: column;
+          align-items: center;
+          gap: 0;
+          background: #06121c;
+          border-top: 1px solid rgba(255, 255, 255, 0.1);
+          padding: 20px;
+        }
+
+        .navlinks.active {
+          display: flex;
+        }
+
+        .navlinks a {
+          width: 100%;
+          text-align: center;
+          padding: 16px;
+        }
+
+        .nav-actions {
+          display: none;
+        }
+      }
+
+      .footer {
+        background: #020b12;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        margin-top: 60px;
+        padding-top: 40px;
+      }
+
+      .footer-container {
+        width: 78%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 30px;
+        flex-wrap: wrap;
+      }
+
+      .footer-left h2 {
+        font-size: 32px;
+        color: #ffd21f;
+      }
+
+      .footer-left p {
+        margin-top: 10px;
+        color: #9fb3c8;
+        font-weight: 600;
+        line-height: 1.5;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-weight: 800;
+      }
+
+      .footer-links a:hover {
+        color: #ffd21f;
+      }
+
+      .footer-socials {
+        display: flex;
+        gap: 12px;
+      }
+
+      .footer-socials .icon img {
+        width: 20px;
+        height: 20px;
+      }
+
+      .footer-bottom {
+        text-align: center;
+        margin-top: 30px;
+        padding: 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        color: #7f8c9a;
+      }
+
+      .footer-bottom small {
+        display: block;
+        margin-top: 5px;
+        font-size: 12px;
+      }
+
+      @media (max-width: 900px) {
+        .footer-container {
+          width: 92%;
+          flex-direction: column;
+          text-align: center;
+          align-items: center;
+        }
+
+        .footer-links {
+          flex-direction: row;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 15px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <canvas id="particles"></canvas>
+
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="logo" />
+        ELAN <span>VS</span> SCAM
+      </div>
+
+      <button class="hamburger" onclick="toggleMenu()">☰</button>
+
+      <div class="navlinks" id="navMenu">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#tokenomics">TOKENOMICS</a>
+        <a href="#roadmap">ROADMAP</a>
+        <a href="#buy">HOW TO BUY</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="icon" href="https://x.com/ElanVsScam">𝕏</a>
+        <a
+          class="icon"
+          href="https://pump.fun/coin/23SSf55rhFSadnESqVtnb7KW5AjdW19X3i2M9Bvupump"
+          target="_blank"
+        >
+          <img src="pump.png" alt="pumpfun" style="width: 22px" />
+        </a>
+        <a
+          class="buy-btn"
+          href="https://pump.fun/coin/23SSf55rhFSadnESqVtnb7KW5AjdW19X3i2M9Bvupump"
+          >BUY $ELANvsSCAM</a
+        >
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="split-line"></div>
+      <div class="vs">VS</div>
+
+      <img class="character left" src="stockman.png" alt="Elan" />
+      <img class="character right" src="elan.png" alt="Stockman" />
+
+      <div class="hero-content">
+        <div class="left-copy">
+          <h1>ELAN MUSK</h1>
+          <br />
+          <p>
+            Elan’s fighting to bring<br />
+            OpenAI back to its<br />
+            original mission.
+          </p>
+        </div>
+
+        <div class="right-copy">
+          <h1>SCAM <br /><span>ALTMAN</span></h1>
+          <br />
+          <p>
+            Scam altman<br />
+            stole a nonprofit.<br />
+          </p>
+        </div>
+      </div>
+
+      <div class="skyline"></div>
+    </section>
+
+    <section class="bottom-panel fade-up" id="about">
+      <div class="panel-text">
+        <p>
+          From Open AI to Closed Control, Elan Saw It First.<br />
+          Elan Musk co-founded OpenAI with Scam Altman as a nonprofit focused on
+          safe, open AI for humanity. then, Elan left the board in 2018 over
+          disagreements for the direction of the company and Microsoft’s growing
+          role of the company. Later, OpenAI took billions from Microsoft.
+          Remember, OPENAI was supposed to NOT be for profit or for closed
+          corporate control.
+        </p>
+        <br />
+        <strong>Power to the people.</strong><br />
+        <span>When the vision changed, Elan didn’t.</span>
+      </div>
+
+      <div class="panel-buttons" id="buy">
+        <a
+          class="buy-btn"
+          href="https://pump.fun/coin/23SSf55rhFSadnESqVtnb7KW5AjdW19X3i2M9Bvupump"
+          >BUY $ELANvsSCAM</a
+        >
+        <a class="chart-btn" href="#">CHART ↗</a>
+      </div>
+
+      <div class="contract-box">
+        <small>CONTRACT ADDRESS</small>
+        <p class="copy">23SSf55rhFSadnESqVtnb7KW5AjdW19X3i2M9Bvupump</p>
+        <br />
+        <small>TOTAL SUPPLY</small>
+        <p>1,000,000,000 $ELANvsSCAM</p>
+        <br />
+        <small>TAX</small>
+        <p style="color: #5eff5e; font-weight: 900">0% BUY / 0% SELL</p>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature fade-up"><b>🛡️</b> COMMUNITY OWNED</div>
+      <div class="feature fade-up"><b>🔒</b> LIQUIDITY LOCKED</div>
+      <div class="feature fade-up"><b>🚫</b> NO TEAM ALLOCATION</div>
+      <div class="feature fade-up"><b>📈</b> FAIR LAUNCH</div>
+      <div class="feature fade-up"><b>🤝</b> BUILT FOR THE PEOPLE</div>
+    </section>
+
+    <section class="sections">
+      <div class="card fade-up" id="tokenomics">
+        <h2>TOKENOMICS</h2>
+
+        <div class="token-v2">
+          <div class="token-row">
+            <span>💰 Total Supply</span>
+            <b>1,000,000,000</b>
+          </div>
+
+          <div class="token-row">
+            <span>🏷️ Ticker</span>
+            <b>$ELANvsSCAM</b>
+          </div>
+
+          <div class="token-row">
+            <span>🚫 Team</span>
+            <b>100% Fairlaunch</b>
+          </div>
+
+          <div class="token-row">
+            <span>⛓️ Chain</span>
+            <b>Solana Network</b>
+          </div>
+
+          <div class="token-row">
+            <span>🚀 Platform</span>
+            <b>Pump.fun</b>
+          </div>
+
+          <div class="token-row">
+            <span>💲 SOL Price</span>
+            <b id="solPrice">Loading...</b>
+          </div>
+
+          <div class="token-row">
+            <span>📊 Market Cap</span>
+            <b id="marketCap">Calculating...</b>
+          </div>
+
+          <div class="contract-v2">
+            <small>CONTRACT</small>
+            <div class="contract-line">
+              <span id="contractText"
+                >23SSf55rhFSadnESqVtnb7KW5AjdW19X3i2M9Bvupump</span
+              >
+              <button onclick="copyContract()">COPY</button>
+            </div>
+          </div>
+
+          <div class="progress-box">
+            <small>Fair Launch</small>
+            <div class="progress-bar">
+              <div id="progressFill"></div>
+            </div>
+            <div class="progress-label">
+              <span>Community Owned</span>
+              <span>100%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up" id="roadmap">
+        <h2>ROADMAP</h2>
+        <div class="roadmap">
+          <div class="phase">
+            <div class="pin" style="border-color: #63ff4f"></div>
+            <p>
+              <b style="color: #63ff4f">PHASE 1</b><br />Launch & Community
+              Building
+            </p>
+          </div>
+          <div class="phase">
+            <div class="pin" style="border-color: #38bdf8"></div>
+            <p>
+              <b style="color: #38bdf8">PHASE 2</b><br />Marketing &
+              Partnerships
+            </p>
+          </div>
+          <div class="phase">
+            <div class="pin" style="border-color: #ffd21f"></div>
+            <p>
+              <b style="color: #ffd21f">PHASE 3</b><br />CEX Listings &
+              Expansion
+            </p>
+          </div>
+          <div class="phase">
+            <div class="pin" style="border-color: #ff443a"></div>
+            <p><b style="color: #ff443a">PHASE 4</b><br />Global Takeover 🚀</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta fade-up">
+      <h2>
+        ⚡ ELAN vs Scam Altman.<br />Choose wisely. Choose
+        <span>$ELANvsSCAM.</span>
+      </h2>
+      <a
+        class="buy-btn"
+        href="https://pump.fun/coin/23SSf55rhFSadnESqVtnb7KW5AjdW19X3i2M9Bvupump"
+        >BUY $ELANvsSCAM</a
+      >
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-left">
+          <h2>$ELANvsSCAM</h2>
+          <p>
+            Built by the community.<br />
+            No insiders. No scams.<br />
+            Just Elan.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#home">HOME</a>
+          <a href="#about">ABOUT</a>
+          <a href="#tokenomics">TOKENOMICS</a>
+          <a href="#roadmap">ROADMAP</a>
+        </div>
+
+        <div class="footer-socials">
+          <a href="https://x.com/ElanVsScam" class="icon">𝕏</a>
+          <a
+            href="https://pump.fun/coin/23SSf55rhFSadnESqVtnb7KW5AjdW19X3i2M9Bvupump"
+            target="_blank"
+            class="icon"
+          >
+            <img src="pump.png" alt="pumpfun" />
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 $ELANvsSCAM. All rights reserved.</p>
+        <small>This is a meme coin. Not financial advice.</small>
+      </div>
+    </footer>
+
+    <script>
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+
+      document.querySelectorAll(".fade-up").forEach((el) => {
+        observer.observe(el);
+      });
+    </script>
+
+    <script>
+      const canvas = document.getElementById("particles");
+      const ctx = canvas.getContext("2d");
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      resizeCanvas();
+
+      let particles = [];
+
+      function createParticles() {
+        particles = [];
+        for (let i = 0; i < 120; i++) {
+          particles.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            r: Math.random() * 2 + 0.5,
+            dx: (Math.random() - 0.5) * 0.5,
+            dy: (Math.random() - 0.5) * 0.5,
+          });
+        }
+      }
+
+      createParticles();
+
+      function animateParticles() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        particles.forEach((p) => {
+          p.x += p.dx;
+          p.y += p.dy;
+
+          if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+          if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = "rgba(255,255,255,.45)";
+          ctx.fill();
+        });
+
+        requestAnimationFrame(animateParticles);
+      }
+
+      animateParticles();
+
+      window.addEventListener("resize", () => {
+        resizeCanvas();
+        createParticles();
+      });
+    </script>
+
+    <script>
+      function copyContract() {
+        const text = document.getElementById("contractText").innerText;
+        navigator.clipboard.writeText(text);
+      }
+
+      fetch(
+        "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd"
+      )
+        .then((res) => res.json())
+        .then((data) => {
+          const sol = data.solana.usd;
+
+          document.getElementById("solPrice").innerText = "$" + sol;
+
+          const supply = 1000000000;
+          const fakePrice = sol * 0.0001;
+          const marketCap = supply * fakePrice;
+
+          document.getElementById("marketCap").innerText =
+            "$" +
+            marketCap.toLocaleString(undefined, { maximumFractionDigits: 0 });
+        })
+        .catch(() => {
+          document.getElementById("solPrice").innerText = "Unavailable";
+          document.getElementById("marketCap").innerText = "Unavailable";
+        });
+    </script>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("navMenu").classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
